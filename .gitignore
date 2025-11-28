@@ -15,8 +15,7 @@ ENV/
 *.swp
 *.swo
 
-# Data files (optional - remove if you want to commit CSV)
-*.csv
+# Data files
 *.xlsx
 *.json
 
